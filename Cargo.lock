@@ -1273,9 +1273,9 @@ dependencies = [
 
 [[package]]
 name = "iso7816"
-version = "0.2.2"
+version = "0.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cedf53c7a948f16076ec811512f186a90009540f3cdfdb8263737244485a9015"
+checksum = "36d1fab0893df61cc78eb30f1be9f4c206cbfcaef043ce2dd8d8351020ce0bf7"
 dependencies = [
  "heapless 0.9.1",
 ]
