@@ -67,7 +67,7 @@ embassy-executor = { version = "0.10", features = ["defmt"] }
 embassy-time = { version = "0.5", features = ["defmt"] }
 embassy-futures = "0.1"
 embassy-sync = { version = "0.8", features = ["defmt"] }
-embassy-usb = { version = "0.6", features = ["defmt", "max-interface-count-8", "max-handler-count-8"] }
+embassy-usb = { version = "0.7", features = ["defmt", "max-interface-count-8", "max-handler-count-8"] }
 embassy-rp = { version = "0.10", features = [
     "defmt",
     "unstable-pac",
